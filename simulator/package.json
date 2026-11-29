@@ -1,0 +1,8 @@
+{
+  "name": "vss-playground-simulator",
+  "private": true,
+  "type": "module",
+  "description": "Streams simulated VSS vehicle signals over WebSocket.",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.22.2" }
+}

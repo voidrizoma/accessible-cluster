@@ -1,0 +1,5 @@
+{
+    "name": "vss-playground-engine",
+    "private": true,
+    "type": "module"
+  }
